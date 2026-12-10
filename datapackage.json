@@ -1,0 +1,110 @@
+{
+  "name": "silver-prices",
+  "title": "Monthly silver prices",
+  "description": "World Bank Pink Sheet monthly silver prices in nominal US dollars per troy ounce, January 1960\u2013November 2026. Frozen snapshot with source benchmark definitions.",
+  "status": "structured",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://datacatalog.worldbank.org/public-licenses",
+      "title": "World Bank default CC BY 4.0 data licence, with additional terms"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Bank Commodity Price Data (The Pink Sheet)",
+      "path": "https://www.worldbank.org/en/research/commodity-markets"
+    },
+    {
+      "title": "Monthly historical workbook, updated 2 December 2026",
+      "path": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-10",
+    "gate": {
+      "minRows": 803,
+      "key": "date",
+      "dateField": "date",
+      "maxKeyLoss": 0
+    }
+  },
+  "resources": [
+    {
+      "name": "monthly",
+      "path": "data/monthly.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Month represented by its first day; not a daily observation",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "price_usd_per_troy_ounce",
+            "type": "number",
+            "description": "Monthly average nominal US dollars per troy ounce; source silver benchmark changes documented in README",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": "date"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "monthly-price",
+      "title": "Silver: monthly average price (nominal US dollars per troy ounce)",
+      "specType": "vega-lite",
+      "resources": [
+        "monthly"
+      ],
+      "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "width": "container",
+        "height": 320,
+        "mark": {
+          "type": "line",
+          "color": "#111827"
+        },
+        "encoding": {
+          "x": {
+            "field": "date",
+            "type": "temporal",
+            "title": "Month"
+          },
+          "y": {
+            "field": "price_usd_per_troy_ounce",
+            "type": "quantitative",
+            "title": "Nominal US dollars / troy ounce",
+            "scale": {
+              "zero": true
+            }
+          },
+          "tooltip": [
+            {
+              "field": "date",
+              "type": "temporal",
+              "title": "Month",
+              "format": "%b %Y"
+            },
+            {
+              "field": "price_usd_per_troy_ounce",
+              "type": "quantitative",
+              "title": "US dollars / troy ounce"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

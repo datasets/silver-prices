@@ -1,0 +1,17 @@
+{
+  "contentExclude": [
+    "archive",
+    "scripts",
+    "AGENTS.md",
+    "build.py",
+    "requirements.txt",
+    "__pycache__",
+    ".github",
+    ".gitignore",
+    ".datahubignore",
+    "FACT.md",
+    "package.json",
+    "package-lock.json",
+    "node_modules"
+  ]
+}
