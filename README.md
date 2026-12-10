@@ -2,7 +2,7 @@ Monthly silver prices from the World Bank's Pink Sheet, from January 1960 to Nov
 
 ## What stands out
 
-Silver's monthly average fell from about $92 per troy ounce in January 2026 to about $47 in November, about half. January was the highest monthly average in this series. These are nominal prices, so the historical ranking does not adjust for inflation; monthly averages also hide daily peaks and troughs.
+Silver's monthly average fell from about $92 per troy ounce in January 2026 to about $47 in November, nearly halving. January was the highest monthly average in this series. These are nominal prices, so the historical ranking does not adjust for inflation; monthly averages also hide daily peaks and troughs.
 
 ## Data
 
