@@ -1,7 +1,7 @@
 {
   "name": "silver-prices",
   "title": "Monthly silver prices",
-  "description": "World Bank Pink Sheet monthly silver prices in nominal US dollars per troy ounce, January 1960\u2013November 2026. Frozen snapshot with source benchmark definitions.",
+  "description": "Monthly average silver price in US dollars per troy ounce, January 1960 to November 2026, from the World Bank. Silver hit a record $92 in January 2026, then fell by nearly half by November.",
   "status": "structured",
   "licenses": [
     {
@@ -63,7 +63,7 @@
   "views": [
     {
       "name": "monthly-price",
-      "title": "Silver: monthly average price (nominal US dollars per troy ounce)",
+      "title": "Silver price, 1960–2026: a record $92 an ounce in January 2026",
       "specType": "vega-lite",
       "resources": [
         "monthly"
@@ -80,12 +80,16 @@
           "x": {
             "field": "date",
             "type": "temporal",
-            "title": "Month"
+            "title": null,
+            "axis": {
+              "tickCount": 8,
+              "format": "%Y"
+            }
           },
           "y": {
             "field": "price_usd_per_troy_ounce",
             "type": "quantitative",
-            "title": "Nominal US dollars / troy ounce",
+            "title": "US dollars per troy ounce (monthly average, not inflation-adjusted)",
             "scale": {
               "zero": true
             }
@@ -103,6 +107,19 @@
               "title": "US dollars / troy ounce"
             }
           ]
+        },
+        "config": {
+          "view": {
+            "stroke": null
+          },
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12,
+            "labelColor": "#555555",
+            "titleColor": "#555555",
+            "gridColor": "#e5e5e5",
+            "domainColor": "#999999"
+          }
         }
       }
     }
