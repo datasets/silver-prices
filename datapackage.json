@@ -1,7 +1,7 @@
 {
   "name": "silver-prices",
   "title": "Monthly silver prices",
-  "description": "Monthly average silver price in US dollars per troy ounce, January 1960 to November 2026, from the World Bank. Silver hit a record $92 in January 2026, then fell by nearly half by November.",
+  "description": "Silver hit a record $92 an ounce in January 2026, then fell by nearly half by November. Monthly average silver price in US dollars per troy ounce, January 1960 to November 2026, from the World Bank.",
   "status": "structured",
   "licenses": [
     {
@@ -63,7 +63,7 @@
   "views": [
     {
       "name": "monthly-price",
-      "title": "Silver price, 1960–2026: a record $92 an ounce in January 2026",
+      "title": "Silver hit a record $92 an ounce in January 2026, then fell by nearly half",
       "specType": "vega-lite",
       "resources": [
         "monthly"
