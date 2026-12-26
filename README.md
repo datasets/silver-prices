@@ -1,4 +1,4 @@
-Silver hit a record $92 an ounce in January 2026, then fell by nearly half by November. Monthly silver prices from the World Bank's Pink Sheet, from January 1960 to November 2026. Prices are monthly averages in nominal US dollars per troy ounce.
+Silver averaged a record $92 an ounce in January 2026, then fell by nearly half by November. Monthly silver prices from the World Bank's Pink Sheet, from January 1960 to November 2026. Prices are monthly averages in nominal US dollars per troy ounce.
 
 ## What stands out
 
